@@ -17,7 +17,7 @@
 
 <br>
 
-<img src="art/terminal-hud.svg" width="100%" alt="Naman Kashyap Systems HUD"/>
+<img src="art/terminal-hud.svg" width="100%" alt="Naman  Systems HUD"/>
 
 </div>
 
