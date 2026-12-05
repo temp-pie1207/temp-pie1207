@@ -34,11 +34,11 @@ name: "Naman Kashyap"
 handle: "@temp-pie1207"
 location: "Gurgaon, India"
 focus:
-  - "AI Agents & Multimodal Orchestration (GPT-4o, HuggingGPT, ElevenLabs)"
-  - "Computer Vision & Traffic Intelligence (YOLO11, OCR, CLIP)"
-  - "3D WebGL Digital Twins & Custom GLSL Shaders (Three.js, OGL)"
-  - "High-Contrast Full Stack Platforms (React 19, Next.js, FastAPI)"
-creative_media: "Video Production & AI Avatar Content (@naman.thisside)"
+  - "AI Agents & Voice (GPT-4o, HuggingGPT, ElevenLabs)"
+  - "Computer Vision (YOLO11, OCR, CLIP)"
+  - "3D WebGL & Shaders (Three.js, OGL, GSAP)"
+  - "Full Stack Platforms (React 19, Next.js, FastAPI)"
+media: "Video Production & AI Content (@naman.thisside)"
 ```
 
 - 🔭 **Currently Shipping:** Production AI vision pipelines, 3D WebGL digital twins, and autonomous agent workflows.
@@ -158,7 +158,7 @@ creative_media: "Video Production & AI Avatar Content (@naman.thisside)"
       <img width="100%" src="https://github-readme-stats-fast.vercel.app/api?username=temp-pie1207&show_icons=true&theme=radical&hide_border=true&title_color=FF69B4&icon_color=EF93C4&bg_color=0D1117&rank_icon=github" alt="GitHub Stats"/>
     </td>
     <td width="50%" align="center">
-      <img width="100%" src="https://streak-stats.demolab.com?user=temp-pie1207&theme=radical&hide_border=true&background=0D1117&ring=FF69B4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=94A3B8" alt="GitHub Streak"/>
+      <img width="100%" src="https://streak-stats.demolab.com?user=temp-pie1207&theme=radical&hide_border=true&background=0D1117" alt="GitHub Streak"/>
     </td>
   </tr>
   <tr>
@@ -185,7 +185,7 @@ creative_media: "Video Production & AI Avatar Content (@naman.thisside)"
 
 <div align="center">
 
-<img src="https://trophy.ryglcloud.net/?username=temp-pie1207&theme=radical&no-frame=true&no-bg=true&column=7" alt="GitHub Trophies"/>
+<img src="https://trophy.ryglcloud.net/?username=temp-pie1207&theme=radical&no-frame=true&column=4" alt="GitHub Trophies"/>
 
 </div>
 
