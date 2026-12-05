@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:4A1D35,80:C45C9D,100:FF69B4&height=230&section=header&text=Naman%20Kashyap&fontSize=62&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20Systems%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%203D%20WebGL%20%E2%80%A2%20Full%20Stack&descAlignY=58&descSize=17" alt="Naman Kashyap Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:4A1D35,80:C45C9D,100:FF69B4&height=230&section=header&text=Naman&fontSize=62&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=AI%20Systems%20%E2%80%A2%20Computer%20Vision%20%E2%80%A2%203D%20WebGL%20%E2%80%A2%20Full%20Stack&descAlignY=58&descSize=17" alt="Naman Header"/>
 
 <a href="https://github.com/temp-pie1207">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=24&duration=3000&pause=900&color=FF69B4&center=true&vCenter=true&width=900&lines=Autonomous+AI+%26+LLM+Agents+(JARVIS+%E2%80%A2+4SLAYERS);Computer+Vision+%26+Edge+ML+(TraffiSense+YOLO11);3D+WebGL+%26+GLSL+Shaders+(Three.js+%E2%80%A2+OGL+%E2%80%A2+PRAVAH);Full+Stack+Engineering+(React+19+%E2%80%A2+Next.js+%E2%80%A2+FastAPI)" alt="Typing SVG"/>
@@ -17,7 +17,7 @@
 
 <br>
 
-<img src="art/terminal-hud.svg" width="100%" alt="Naman  Systems HUD"/>
+<img src="art/terminal-hud.svg" width="100%" alt="Naman Systems HUD"/>
 
 </div>
 
@@ -30,7 +30,7 @@
 <td width="64%" valign="top">
 
 ```yaml
-name: "Naman Kashyap"
+name: "Naman"
 handle: "@temp-pie1207"
 location: "Gurgaon, India"
 focus:

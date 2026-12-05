@@ -77,8 +77,8 @@
   <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">
     <!-- Line 1 -->
     <text x="26" y="66" fill="#FF69B4" font-weight="700">❯ whoami</text>
-    <text x="142" y="66" fill="#F8FAFC">Naman Kashyap</text>
-    <text x="268" y="66" fill="#94A3B8">— AI Systems Engineer, Computer Vision &amp; 3D WebGL Architect</text>
+    <text x="142" y="66" fill="#F8FAFC">Naman</text>
+    <text x="196" y="66" fill="#94A3B8">— AI Systems Engineer, Computer Vision &amp; 3D WebGL Architect</text>
 
     <!-- Line 2 -->
     <text x="26" y="96" fill="#FF69B4" font-weight="700">❯ core.ai</text>
